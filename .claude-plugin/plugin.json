@@ -1,0 +1,10 @@
+{
+  "name": "upstate",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to Upstate: read deployment receipts, app health and alerts, and verify a deploy honestly.",
+  "author": { "name": "Upstate", "url": "https://upstate.cloud" },
+  "homepage": "https://upstate.cloud/docs/coding-agents",
+  "repository": "https://github.com/Upstate-run/claude-plugin",
+  "license": "MIT",
+  "keywords": ["upstate", "deployments", "kamal", "monitoring"]
+}

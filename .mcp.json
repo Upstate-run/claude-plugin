@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "upstate": {
+      "type": "http",
+      "url": "https://upstate.cloud/mcp"
+    }
+  }
+}

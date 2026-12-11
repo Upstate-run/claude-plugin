@@ -1,0 +1,12 @@
+{
+  "name": "upstate",
+  "description": "Upstate plugins for Claude Code",
+  "owner": { "name": "Upstate", "email": "rob@upstate.cloud" },
+  "plugins": [
+    {
+      "name": "upstate",
+      "source": "./",
+      "description": "Connect Claude Code to Upstate: read deployment receipts, app health and alerts, and verify a deploy honestly."
+    }
+  ]
+}
