@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+Adds the Upstate plugin for Codex with the shared verification and alert investigation skills and the existing read-only Upstate MCP connection. Supports the Upstate marketplace in both Claude Code and Codex.
+
 ## 0.2.1
 
 The verify-deploy skill identifies the requested deployment's receipt and keeps that receipt ID fixed while waiting. It reports missing evidence when the receipt cannot be identified or becomes unavailable.

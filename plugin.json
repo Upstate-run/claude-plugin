@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "upstate",
+  "version": "0.3.0",
+  "description": "Read Upstate deployment receipts, app health and alerts, and investigate production evidence.",
+  "author": { "name": "Upstate", "url": "https://upstate.cloud" },
+  "homepage": "https://upstate.cloud/docs/coding-agents",
+  "repository": "https://github.com/Upstate-run/claude-plugin",
+  "license": "MIT",
+  "keywords": ["upstate", "deployments", "kamal", "monitoring"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Upstate",
+        "shortDescription": "Read deployment receipts, app health and alerts",
+        "longDescription": "Verify deployments and investigate production alerts using read-only Upstate tools and independent evidence.",
+        "developerName": "Upstate",
+        "category": "Developer Tools",
+        "capabilities": ["Read"],
+        "websiteURL": "https://upstate.cloud",
+        "defaultPrompt": ["Verify my latest deployment", "Investigate an Upstate alert"]
+      }
+    }
+  }
+}
