@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+Adds the Upstate mark to the Codex plugin listing and composer.
+
 ## 0.3.0
 
 Adds the Upstate plugin for Codex with the shared verification and alert investigation skills and the existing read-only Upstate MCP connection. Supports the Upstate marketplace in both Claude Code and Codex.
