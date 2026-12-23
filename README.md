@@ -57,7 +57,9 @@ To use the plugin instead:
 - The Upstate MCP server (`https://upstate.cloud/mcp`).
 - `verify-deploy`: identify the deployment receipt, wait for it and report its verdict honestly.
 - `investigate-alert`: read open alerts, events and receipts and report what is known.
+- `deploy-app`: deploy an app to a server you already have with Kamal and wait for the receipt. It runs `upstate` and `kamal` on your computer and asks before changing your server.
+- `fix-error`: take one error from Upstate, fix it in your repository at the version that ran, and check after the deploy whether it was seen again. It asks before opening a pull request.
 
-Try asking "Verify the deploy that just finished" or "Investigate this alert."
+Try asking "Verify the deploy that just finished", "Investigate this alert." or "Fix the newest error."
 
 Docs: https://upstate.cloud/docs/coding-agents

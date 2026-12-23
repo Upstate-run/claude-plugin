@@ -1,7 +1,7 @@
 {
   "name": "upstate",
   "description": "Upstate plugins for Claude Code",
-  "owner": { "name": "Upstate", "email": "rob@upstate.cloud" },
+  "owner": { "name": "Upstate", "email": "support@upstate.cloud" },
   "plugins": [
     {
       "name": "upstate",

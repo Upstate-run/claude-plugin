@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+Use `deploy-app` to deploy an app with Kamal to a server you already have and check the Upstate deployment receipt.
+
+Use `fix-error` to reproduce a reported error in a local test, prepare a fix and check for new occurrences after a verified deploy.
+
 ## 0.3.1
 
 Adds the Upstate mark to the Codex plugin listing and composer.
