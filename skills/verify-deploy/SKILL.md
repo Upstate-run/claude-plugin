@@ -12,9 +12,10 @@ Use the Upstate MCP tools. They are read-only: they never deploy, roll back or c
 3. Call `wait_for_deployment_receipt` with that receipt's `public_id` and the selected account. Each call holds for at most 25 seconds. While `done` is false, call it again with the same `public_id` and `timeout_seconds` set to `remaining_seconds`. The total budget defaults to 300 seconds and is at most 600. If the pinned receipt becomes unavailable, report that the evidence is unavailable.
 4. Report the receipt ID, version, and status in plain words:
    - `verified` is the only status that means the deployment was independently confirmed.
+   - `reported` means the deploy workflow reported that a deploy started or finished, and nothing independently checked it. The receipt's `explanation` says which. This is how Compose and other non-Kamal deploys end. It is not success: say what was reported and that it is not verified, and include the `explanation` and `next_action`.
    - `needs_attention`, `incomplete`, `verifying` and `superseded` are not success. Say so, and include the receipt's explanation and every attention item.
-5. A receipt confirms the deployment and the observed runtime, not application behavior. Do not say the app "works" or is "healthy" because a receipt is verified.
-6. Receipts contain independent observations. Do not claim a before/after difference caused a problem or a fix.
+5. A verified receipt confirms the deployment and the observed runtime, not application behavior. Do not say the app "works" or is "healthy" because a receipt is verified.
+6. Do not claim a before/after difference caused a problem or a fix.
 7. If the receipt is not `verified`, or it is older, call `get_investigation_context` with its `public_id`. It says whether a newer verified deployment replaced it, whether its servers are still reporting, and what is unknown.
 8. If the user wants more, call `get_app_health` or `compare_deployments` and report what they return, with the same care.
 

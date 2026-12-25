@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+The verify-deploy skill says when a deploy was only reported by its workflow, and does not call it verified.
+
 ## 0.4.0
 
 Use `deploy-app` to deploy an app with Kamal to a server you already have and check the Upstate deployment receipt.
