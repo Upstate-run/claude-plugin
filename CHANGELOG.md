@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2
+
+The verify-deploy skill reads receipts for watched container groups deployed without Kamal.
+
 ## 0.4.1
 
 The verify-deploy skill says when a deploy was only reported by its workflow, and does not call it verified.

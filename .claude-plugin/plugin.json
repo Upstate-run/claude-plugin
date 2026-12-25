@@ -1,6 +1,6 @@
 {
   "name": "upstate",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Connect Claude Code to Upstate: read deployment receipts, app health and alerts, and verify a deploy honestly.",
   "author": { "name": "Upstate", "url": "https://upstate.cloud" },
   "homepage": "https://upstate.cloud/docs/coding-agents",
