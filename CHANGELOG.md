@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.3
+
+The investigate-alert skill can now suggest a change to your code or configuration, as a draft pull request you review.
+
 ## 0.4.2
 
 The verify-deploy skill reads receipts for watched container groups deployed without Kamal.
